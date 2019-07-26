@@ -1,8 +1,8 @@
 # File Upload
-### File Validation
-### Data Formats
-### Unique Identiers
-### DOIs
-### Versioning
-### Deletion and Retraction
-### Controlled Access Data
+# File Validation
+# Data Formats
+# Unique Identiers
+# DOIs
+# Versioning
+# Deletion and Retraction
+# Controlled Access Data
